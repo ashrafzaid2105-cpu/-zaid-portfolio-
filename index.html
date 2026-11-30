@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAID | Player Portfolio</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:#080808;color:white;
+ font-family:monospace;overflow-x:hidden;
+}
+nav{
+ display:flex;justify-content:space-between;
+ align-items:center;padding:20px 7%;
+ border-bottom:1px solid #444;
+}
+.logo{font-size:27px;font-weight:1000}
+nav a{color:#aaa;text-decoration:none;margin-left:17px;font-size:12px}
+nav a:hover{color:white}
+.pixel{font-weight:1000;letter-spacing:-5px;line-height:.95}
+.outline{
+ color:transparent;
+ -webkit-text-stroke:1px white;
+}
+.hero{
+ min-height:520px;padding:90px 7%;
+ display:flex;flex-direction:column;
+ justify-content:center;
+ background:repeating-linear-gradient(
+  0deg,transparent,transparent 3px,#ffffff06 4px
+ );
+}
+.eyebrow{font-size:11px;letter-spacing:3px;color:#999}
+.hero h1{font-size:clamp(75px,15vw,140px);margin:30px 0}
+.hero p{color:#aaa;line-height:1.8;max-width:450px}
+.buttons{display:flex;gap:15px;margin-top:30px;flex-wrap:wrap}
+.btn{
+ padding:14px 20px;border:2px solid white;
+ background:white;color:black;text-decoration:none;
+ font-weight:bold;display:inline-block;
+ transition:.25s;
+}
+.btn:hover{
+ background:black;color:white;
+ transform:translateY(-5px);
+ box-shadow:5px 5px white;
+}
+.secondary{background:transparent;color:white}
+section{padding:75px 7%;border-top:1px solid #333}
+h2{font-size:clamp(40px,8vw,65px);margin:20px 0 30px}
+.about{max-width:650px;color:#aaa;line-height:2}
+.stats{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:12px;margin-top:30px
+}
+.stat,.card{
+ background:#101010;border:1px solid #555;
+ padding:22px;transition:.25s;
+}
+.stat:hover,.card:hover{
+ transform:translateY(-6px);
+ border-color:white;
+ box-shadow:5px 5px white;
+}
+.stat strong{display:block;margin-top:12px}
+.grid{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:16px;
+}
+.card h3{font-size:25px;margin:25px 0 15px}
+.card p{color:#999;font-size:12px;line-height:1.9}
+.status{font-size:10px;letter-spacing:2px;margin-top:20px}
+.skills{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:12px;
+}
+.skill{
+ border:1px solid #555;padding:20px 8px;
+ text-align:center;transition:.2s;
+}
+.skill:hover{background:white;color:black;transform:scale(1.05)}
+.skill span{font-size:28px;display:block;margin-bottom:12px}
+.skill small{font-size:10px}
+.timeline{border-left:2px solid white;padding-left:25px}
+.event{margin-bottom:30px}
+.event p{color:#999;font-size:12px;margin-top:10px;line-height:1.8}
+.contact{text-align:center}
+.contact p{color:#999;margin:20px auto;line-height:2;max-width:420px}
+footer{
+ border-top:1px solid #333;padding:25px 7%;
+ display:flex;justify-content:space-between;
+ gap:15px;color:#888;font-size:10px
+}
+.reveal{
+ opacity:0;transform:translateY(25px);
+ transition:opacity .7s,transform .7s
+}
+.reveal.show{opacity:1;transform:translateY(0)}
+.blink{animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+@media(max-width:600px){
+ nav{padding:18px 5%}
+ nav a{margin-left:8px;font-size:9px}
+ .hero{padding:80px 6%;min-height:450px}
+ section{padding:60px 6%}
+ .grid{grid-template-columns:1fr}
+ .skills{grid-template-columns:repeat(2,1fr)}
+ .stats{grid-template-columns:1fr}
+ footer{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ html{scroll-behavior:auto}
+ .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">Z.</div>
+ <div>
+  <a href="#about">ABOUT</a>
+  <a href="#projects">LEVELS</a>
+  <a href="#skills">SKILLS</a>
+  <a href="#contact">CONTACT</a>
+ </div>
+</nav>
+
+<header class="hero">
+ <div class="eyebrow">PLAYER 001 / PORTFOLIO 2026</div>
+ <p style="margin-top:35px">WELCOME TO MY WORLD <span class="blink">_</span></p>
+ <h1 class="pixel">ZAID<span class="outline">.</span></h1>
+ <p>Aspiring Developer. Future Innovator. Always leveling up.</p>
+ <div class="buttons">
+  <a href="#projects" class="btn">▶ EXPLORE MY WORK</a>
+  <a href="#contact" class="btn secondary">LET'S CONNECT ↗</a>
+ </div>
+ <p style="margin-top:55px;font-size:10px;letter-spacing:3px">
+  ▼ SCROLL TO START YOUR ADVENTURE
+ </p>
+</header>
+
+<section id="about" class="reveal">
+ <div class="eyebrow">01 / PLAYER PROFILE</div>
+ <h2 class="pixel">THE PLAYER<span class="outline">.</span></h2>
+ <div class="about">
+  Hey! I'm <strong style="color:white">Zaid</strong>, an aspiring tech enthusiast passionate about programming, artificial intelligence and cybersecurity.
+  <br><br>
+  I'm currently building my skills, exploring new technologies and turning ideas into real projects. Every challenge is another opportunity to level up.
+ </div>
+ <div class="stats">
+  <div class="stat"><small class="eyebrow">CURRENT STATUS</small><strong>LEARNING</strong></div>
+  <div class="stat"><small class="eyebrow">MAIN QUEST</small><strong>TECH</strong></div>
+  <div class="stat"><small class="eyebrow">PLAYER MODE</small><strong>CREATIVE</strong></div>
+ </div>
+</section>
+
+<section id="projects" class="reveal">
+ <div class="eyebrow">02 / QUEST SELECT</div>
+ <h2 class="pixel">MY LEVELS<span class="outline">.</span></h2>
+ <p class="about" style="margin-bottom:25px">
+  Every project is a new level. Select your next challenge.
+ </p>
+ <div class="grid">
+  <div class="card">
+   <div class="eyebrow">LEVEL 01</div>
+   <h3>WEB DEVELOPMENT</h3>
+   <p>Building responsive websites and exploring web design.</p>
+   <div class="status">STATUS: IN PROGRESS</div>
+  </div>
+  <div class="card">
+   <div class="eyebrow">LEVEL 02</div>
+   <h3>C PROGRAMMING</h3>
+   <p>Learning programming fundamentals, logic and problem-solving.</p>
+   <div class="status">STATUS: IN PROGRESS</div>
+  </div>
+  <div class="card">
+   <div class="eyebrow">LEVEL 03</div>
+   <h3>CYBER SECURITY</h3>
+   <p>Exploring cybersecurity concepts and digital security.</p>
+   <div class="status">STATUS: UNLOCKING</div>
+  </div>
+  <div class="card">
+   <div class="eyebrow">LEVEL 04</div>
+   <h3>ARTIFICIAL INTELLIGENCE</h3>
+   <p>Discovering AI and intelligent technologies.</p>
+   <div class="status">STATUS: UNLOCKING</div>
+  </div>
+ </div>
+ <p class="eyebrow" style="margin-top:25px">MORE LEVELS COMING SOON ...</p>
+</section>
+
+<section id="skills" class="reveal">
+ <div class="eyebrow">03 / INVENTORY</div>
+ <h2 class="pixel">POWER-UPS<span class="outline">.</span></h2>
+ <p class="about" style="margin-bottom:25px">
+  My current skills and abilities.
+ </p>
+ <div class="skills">
+  <div class="skill"><span>⌨</span><strong>C</strong><br><small>LEARNING</small></div>
+  <div class="skill"><span>◇</span><strong>HTML</strong><br><small>LEARNING</small></div>
+  <div class="skill"><span>▤</span><strong>CSS</strong><br><small>LEARNING</small></div>
+  <div class="skill"><span>◉</span><strong>AI</strong><br><small>EXPLORING</small></div>
+  <div class="skill"><span>⌘</span><strong>LINUX</strong><br><small>EXPLORING</small></div>
+  <div class="skill"><span>◈</span><strong>NETWORKING</strong><br><small>EXPLORING</small></div>
+  <div class="skill"><span>✦</span><strong>CREATIVITY</strong><br><small>ACTIVE</small></div>
+  <div class="skill"><span>⬡</span><strong>PROBLEM SOLVING</strong><br><small>ACTIVE</small></div>
+ </div>
+</section>
+
+<section class="reveal">
+ <div class="eyebrow">04 / ACHIEVEMENT LOG</div>
+ <h2 class="pixel">THE JOURNEY<span class="outline">.</span></h2>
+ <div class="timeline">
+  <div class="event">
+   <div class="eyebrow">ACHIEVEMENT 001</div>
+   <h3 style="margin-top:10px">THE BEGINNING</h3>
+   <p>Started my journey into technology and programming.</p>
+  </div>
+  <div class="event">
+   <div class="eyebrow">ACHIEVEMENT 002</div>
+   <h3 style="margin-top:10px">SKILL BUILDER</h3>
+   <p>Exploring coding, AI and cybersecurity.</p>
+  </div>
+  <div class="event">
+   <div class="eyebrow">ACHIEVEMENT 003</div>
+   <h3 style="margin-top:10px">NEXT LEVEL</h3>
+   <p>Building projects and learning by doing.</p>
+  </div>
+ </div>
+</section>
+
+<section id="contact" class="contact reveal">
+ <div class="eyebrow">05 / FINAL QUEST</div>
+ <h2 class="pixel">LET'S BUILD<br><span class="outline">SOMETHING.</span></h2>
+ <p>
+  Have an idea, a project or an opportunity?
+  Let's connect and create something awesome.
+ </p>
+ <a href="mailto:your.email@example.com" class="btn">
+  ✉ CONTACT ME
+ </a>
+ <p class="eyebrow" style="margin-top:30px">
+  PLAYER ZAID IS READY FOR THE NEXT QUEST.
+ </p>
+</section>
+
+<footer>
+ <span>© 2026 ZAID. ALL RIGHTS RESERVED.</span>
+ <span>INSERT COIN ▮ PRESS START TO CONTINUE</span>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('show');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:0.12});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+ observer.observe(el);
+});
+</script>
+
+</body>
+</html>
